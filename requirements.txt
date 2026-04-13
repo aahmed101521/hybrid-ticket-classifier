@@ -1,0 +1,9 @@
+pandas
+datasets
+scikit-learn
+sentence-transformers
+joblib
+ollama
+fastapi
+uvicorn
+pydantic
